@@ -1,0 +1,8 @@
+
+// https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces
+// By en:User:Cburnett - Own work
+// This W3C - unspecified vector image was created with Inkscape., CC BY - SA 3.0, https://commons.wikimedia.org/w/index.php?curid=1499810
+https://creativecommons.org/licenses/by-sa/3.0/ • resized via viewBox
+Opening names from Lichess chess-openings (CC0), via chess-openings-graph 0.1.0. See /openings-license.txt
+Stockfish.js 17.1 lite single-threaded, GPLv3. Source and build instructions https://github.com/nmrugg/stockfish.js/tree/v17.1.0 and https://registry.npmjs.org/stockfish/-/stockfish-17.1.0.tgz — license /GPL-3.txt
+Chessops (GPL-3.0-or-later) https://github.com/niklasf/chessops · OTPAuth (MIT) https://github.com/hectorm/otpauth · Third party notices /third-party.txt
