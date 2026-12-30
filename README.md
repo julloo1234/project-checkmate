@@ -1,36 +1,37 @@
-# ♞ checkmate
+# ♞ checkmate 
 
-A modern chess platform for casual and competitive players.
+## 📥 How to download and install
 
-## 🌐 Play online
+1. Scroll down to **Assets** below.
+2. Download **checkmate-Setup.exe**.
+3. Open the downloaded installer.
+4. Follow the installation instructions.
+5. Launch **checkmate** from your desktop or Start menu.
+6. Log in or create a free account and start playing!
 
-[Play checkmate](https://julloo1234.github.io/project-checkmate/)
+## ⚠️ Windows security notice
 
-No installation required. Play directly in your browser.
+The installer is currently unsigned, so Windows SmartScreen may display a warning. Only proceed if you trust the download and have verified its source.
 
-## 💻 Download for Windows
-
-1. Visit the [Releases page](https://github.com/julloo1234/project-checkmate/releases/latest).
-2. Scroll down to **Assets**.
-3. Download the Windows version.
-4. Extract the files if downloaded as a ZIP.
-5. Launch checkmate and start playing!
-
-## ✨ Features
+## 🎮 Features
 
 - Online multiplayer
-- Play against bots
-- ELO rating system
-- Chess puzzles
-- Leaderboards
-- Friend challenges
-- Spectate games
-- Customizable profiles
-- Multiple time controls
-- Rated and casual matches
+- Stockfish-powered bots and analysis
+- Competitive ELO ratings
+- Puzzles and tournaments
+- Friends, messaging and spectating
+- Multiple chess variants
+- Customizable profiles and board themes
+- Transparent glass interface
 
-## 🐛 Bugs and suggestions
+## 🌐 Play without downloading
 
-Found a bug or have a feature suggestion? Report it [here](https://github.com/julloo1234/project-checkmate/issues).
+[Play checkmate in your browser](https://knightfall.jurko123.chatgpt.site/)
 
-⭐ Star this repository if you enjoy checkmate!
+## 🐛 Report a problem
+
+[Report bugs or suggest features](https://github.com/julloo1234/project-checkmate/issues)
+
+**Completely free to play.**
+
+Enjoy checkmate! ♞
